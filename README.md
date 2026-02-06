@@ -1,7 +1,10 @@
 <div align="center">
 
-<img src="https://www.syyclops.com/SyyLogo.svg" alt="Syyclops" width="300">
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.syyclops.com/SyyLogo.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/929f7db6-880e-4589-b409-f0ae315c2a25">
+  <img src="https://github.com/user-attachments/assets/929f7db6-880e-4589-b409-f0ae315c2a25" alt="Syyclops" width="300">
+</picture>
 
 </div>
 
