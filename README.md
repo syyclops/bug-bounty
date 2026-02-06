@@ -18,7 +18,7 @@ Learn more at **[syyclops.com](https://syyclops.com)**
 
 We take security seriously and appreciate responsible disclosure from the community.
 
-If you've found a vulnerability, please review our **[Security Policy](.github/SECURITY.md)** for reporting guidelines.
+If you've found a vulnerability, please review our **[Security Policy](SECURITY.md)** for reporting guidelines.
 
 **Do not** report security issues through public GitHub issues or pull requests.
 
